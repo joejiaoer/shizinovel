@@ -1,0 +1,38 @@
+/* SPDX-License-Identifier: AGPL-3.0-or-later */
+.custom-novel { max-width: 840px; }
+.custom-novel .page-head { margin-bottom: 22px; }
+.custom-novel h2 { font-size: 20px; font-weight: 680; }
+.custom-novel small { font-size: 14px; font-weight: 400; margin-inline-start: 6px; }
+.custom-novel label, .custom-novel .section-head { font-size: 15px; font-weight: 550; }
+.custom-novel b { color: var(--action); }
+.custom-choices { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.custom-choices select, .custom-story :is(input, textarea) {
+  display: block; width: 100%; border: 1px solid var(--line); border-radius: 12px;
+  background: var(--surface); color: var(--ink); padding: 10px 14px; margin-top: 8px;
+  font-size: 16px; line-height: 1.65; font-weight: 400; resize: vertical;
+}
+.custom-story :is(input, textarea):focus { border-color: var(--primary); }
+.custom-tags { margin-top: 22px; }
+.custom-tags summary { color: var(--action); cursor: pointer; width: fit-content; padding-block: 12px; font-size: 14px; }
+.custom-tags .tag-browser { height: clamp(240px, 40dvh, 420px); }
+.custom-story { display: grid; gap: 18px; border-top: 1px solid var(--line); padding-top: 22px; margin-top: 10px; }
+.custom-story .section-head { flex-wrap: wrap; gap: 6px; }
+.custom-story .text-action { color: var(--action); }
+.custom-preview {
+  scroll-margin-top: calc(var(--header-height) + 16px); margin-block: 20px; padding: clamp(16px, 3vw, 28px);
+  background: var(--surface); border: 1px solid var(--primary); border-radius: 16px; outline: none;
+}
+.custom-preview h3, .custom-info h3 { margin-top: 20px; font-weight: 650; }
+.custom-novel :is(textarea, input, select) { scroll-margin-block: 100px; }
+.custom-novel .tag-input input { min-width: min(9em, 100%); }
+.custom-preview p, .custom-info p { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.8; }
+.custom-novel footer { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: end; }
+.custom-novel footer p { flex: 1 0 min(100%, 300px); }
+.custom-novel .primary-btn { min-width: 112px; }
+@media (max-width: 600px) {
+  .custom-choices { grid-template-columns: 1fr 1fr; gap: 14px; }
+  .custom-choices label { min-width: 0; }
+  .custom-choices label:last-child { grid-column: 1 / -1; }
+  .custom-novel footer p { flex-basis: 100%; }
+  .custom-novel footer button { flex: 1; min-width: 0; }
+}

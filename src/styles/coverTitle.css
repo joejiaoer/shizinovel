@@ -1,0 +1,88 @@
+/* SPDX-License-Identifier: AGPL-3.0-or-later */
+.cover-caption {
+  --paper: rgb(255 255 255 / 93%);
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  user-select: none;
+}
+.cover-caption::before, .cover-title-area {
+  position: absolute;
+  inset: 0;
+}
+.cover-caption::before { content: ''; background: var(--paper); }
+.cover-title-area { display: flex; align-items: flex-start; justify-content: center; overflow: hidden; }
+.cover-copy {
+  display: flex;
+  flex-direction: column;
+  flex: none;
+  inline-size: 100%;
+  gap: 3cqw;
+}
+.cover-caption .cover-words {
+  flex: none;
+  font: 650 18.5cqw/1.14 var(--font-ui);
+  color: #0c1530;
+  letter-spacing: 0;
+  white-space: normal;
+  text-align: start;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.cover-caption .cover-byline {
+  flex: none;
+  font: 520 8cqw/1.25 var(--font-ui);
+  color: #303646;
+  text-align: start;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.cover-caption:is([data-layout=right], [data-layout=left], [data-layout=center]) .cover-copy {
+  writing-mode: vertical-rl;
+  gap: 2cqw;
+}
+.cover-caption:is([data-layout=right], [data-layout=left], [data-layout=center]) .cover-byline {
+  text-align: end;
+}
+
+/* 1. 左上角柔光 */
+.cover-caption[data-layout=corner]::before {
+  background: radial-gradient(ellipse 150% 58% at -12% -5%, white, var(--paper) 82%, transparent 100%);
+}
+.cover-caption[data-layout=corner] .cover-title-area { inset: 5% 13% 61% 8%; }
+
+/* 2. 中段横带 */
+.cover-caption[data-layout=band]::before { inset: 28% 0 30%; }
+.cover-caption[data-layout=band] .cover-title-area { inset: 32.5% 10% 33% 11%; }
+
+/* 3. 右侧通栏 */
+.cover-caption[data-layout=right]::before { inset: 0 0 0 54%; }
+.cover-caption[data-layout=right] .cover-title-area { inset: 5% 4% 5% 58%; }
+
+/* 4. 下半幅渐隐 */
+.cover-caption[data-layout=lower]::before {
+  inset: 40% 0 0;
+  background: linear-gradient(var(--paper) 65%, transparent);
+}
+.cover-caption[data-layout=lower] .cover-title-area { inset: 45% 8% 21%; }
+
+/* 5. 顶部渐隐 */
+.cover-caption[data-layout=top]::before {
+  bottom: 53%;
+  background: linear-gradient(var(--paper) 75%, transparent);
+}
+.cover-caption[data-layout=top] .cover-title-area { inset: 4% 7% 62%; }
+
+/* 6. 左上竖签 */
+.cover-caption[data-layout=left]::before { inset: 0 50% 32% 0; }
+.cover-caption[data-layout=left] .cover-title-area { inset: 7% 54% 36% 4%; }
+
+/* 7. 居中竖签 */
+.cover-caption[data-layout=center]::before { inset: 12% 26% 14%; }
+.cover-caption[data-layout=center] .cover-title-area { inset: 17% 30% 19%; }
+
+/* 8. 上方短签随行数增高 */
+.cover-caption[data-layout=label]::before { content: none; }
+.cover-caption[data-layout=label] .cover-title-area { inset: 13% 16% 42%; }
+.cover-caption[data-layout=label] .cover-copy { padding: 4cqw 6cqw; background: var(--paper); }

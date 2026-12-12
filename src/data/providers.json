@@ -1,0 +1,98 @@
+[
+  {
+    "name": "OpenAI",
+    "base_url": "https://api.openai.com/v1",
+    "kind": "open_ai_compatible",
+    "icon": "openai.svg"
+  },
+  {
+    "name": "Gemini",
+    "base_url": "https://generativelanguage.googleapis.com/v1beta",
+    "kind": "gemini",
+    "icon": "gemini-color.svg"
+  },
+  {
+    "name": "硅基流动",
+    "base_url": "https://api.siliconflow.cn/v1",
+    "kind": "open_ai_compatible",
+    "icon": "siliconflow.svg"
+  },
+  {
+    "name": "DeepSeek",
+    "base_url": "https://api.deepseek.com/v1",
+    "kind": "open_ai_compatible",
+    "icon": "deepseek-color.svg"
+  },
+  {
+    "name": "月之暗面",
+    "base_url": "https://api.moonshot.cn/v1",
+    "kind": "open_ai_compatible",
+    "icon": "moonshot.svg"
+  },
+  {
+    "name": "OpenRouter",
+    "base_url": "https://openrouter.ai/api/v1",
+    "kind": "open_ai_compatible",
+    "icon": "openrouter.svg"
+  },
+  {
+    "name": "Vercel AI Gateway",
+    "base_url": "https://ai-gateway.vercel.sh/v1",
+    "kind": "open_ai_compatible",
+    "icon": "vercel.svg"
+  },
+  {
+    "name": "阿里云百炼",
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "kind": "open_ai_compatible",
+    "icon": "alibabacloud-color.svg"
+  },
+  {
+    "name": "火山引擎",
+    "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+    "kind": "open_ai_compatible",
+    "icon": "bytedance-color.svg"
+  },
+  {
+    "name": "智谱AI开放平台",
+    "base_url": "https://open.bigmodel.cn/api/paas/v4",
+    "kind": "open_ai_compatible",
+    "icon": "zhipu-color.svg"
+  },
+  {
+    "name": "阶跃星辰",
+    "base_url": "https://api.stepfun.com/v1",
+    "kind": "open_ai_compatible",
+    "icon": "stepfun-color.svg"
+  },
+  {
+    "name": "302.AI",
+    "base_url": "https://api.302.ai/v1",
+    "kind": "open_ai_compatible",
+    "icon": "302ai.svg"
+  },
+  {
+    "name": "腾讯Hunyuan",
+    "base_url": "https://tokenhub.tencentmaas.com/v1",
+    "kind": "open_ai_compatible",
+    "icon": "hunyuan-color.svg"
+  },
+  {
+    "name": "xAI",
+    "base_url": "https://api.x.ai/v1",
+    "kind": "open_ai_compatible",
+    "icon": "xai.svg"
+  },
+  {
+    "name": "MiniMax",
+    "base_url": "https://api.minimaxi.com/anthropic/v1",
+    "kind": "anthropic",
+    "icon": "minimax-color.svg"
+  },
+  {
+    "name": "MIMO",
+    "base_url": "https://api.xiaomimimo.com/v1",
+    "kind": "open_ai_compatible",
+    "icon": "xiaomimimo.svg"
+  }
+]

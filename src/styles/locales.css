@@ -1,0 +1,72 @@
+.language-select {
+  width: min(70%, 244px);
+  padding: 9px 12px;
+  border-radius: 10px;
+  background: var(--field);
+  color: var(--ink);
+}
+.language-select option { background: var(--surface); }
+
+html:not(:lang(zh)) :is(.page-head, .chapter-nav, .chapter-meta) {
+  flex-wrap: wrap;
+  row-gap: 10px;
+}
+html:not(:lang(zh)) .line-tabs { overflow-x: auto; }
+html:not(:lang(zh)) :is(.primary-btn, .outline-btn, .choices button, .text-action) {
+  white-space: normal;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  flex-shrink: 1;
+  line-height: 1.35;
+}
+html:not(:lang(zh)) :is(.primary-btn, .outline-btn) { padding-block: 6px; }
+html:not(:lang(zh)) :is(.choices, .option-row, .font-row, .settings-layout .grid > *, .settings-layout :is(input, select, textarea)) {
+  min-width: 0;
+}
+html:not(:lang(zh)) .choices { flex-shrink: 0; }
+html:not(:lang(zh)) .choices button { font-size: 13px; }
+html:not(:lang(zh)) .settings-layout { overflow-wrap: anywhere; }
+html:not(:lang(zh)) :is(.chapter-nav, .reader-options, .modal-box) { overflow-wrap: anywhere; }
+html:not(:lang(zh)) :is(.primary-btn, .outline-btn, .text-action) svg { flex-shrink: 0; }
+@media (width > 940px) and (height > 540px) {
+  html:not(:lang(zh)) .reader-page { --tools-width: 90px; }
+  html:not(:lang(zh)) .reader-tools button { padding-inline: 3px; }
+}
+@media (max-width: 940px), (max-height: 540px) {
+  html:not(:lang(zh)) .reader-tools { grid-template-columns: repeat(6, minmax(0, 1fr)); padding-inline: 0; }
+  html:not(:lang(zh)) .reader-tools button { font-size: min(2.65vw, 12px); padding-inline: 0; }
+}
+@media (min-width: 1121px) {
+  html:not(:lang(zh)) .desktop-nav { gap: clamp(18px, 1.9vw, 28px); margin-left: clamp(24px, 2.25vw, 38px); }
+  html:not(:lang(zh)) .desktop-nav button { font-size: 15px; }
+}
+@media (min-width: 761px) and (max-width: 1120px) {
+  html:not(:lang(zh)) .desktop-nav { gap: 1.4vw; margin-left: 1.6vw; }
+  html:not(:lang(zh)) .desktop-nav button { font-size: 14px; }
+  html:not(:lang(zh)) .brand { font-size: 18px; }
+  html:not(:lang(zh)) .search-inner { width: 15vw; }
+}
+@media (max-width: 500px) {
+  html:not(:lang(zh)) .brand { font-size: 17px; }
+  html:not(:lang(zh)) .chapter-nav { gap: 6px; }
+  html:not(:lang(zh)) .chapter-nav button { font-size: 13px; padding-inline: 8px; }
+  html:not(:lang(zh)) .option-row { gap: 6px; }
+}
+
+.brand { flex: none; }
+.search-inner input { min-width: 0; }
+html:not(:lang(zh)) .option-row { flex-wrap: wrap; }
+html:not(:lang(zh)) .option-row > span { flex: 1 1 90px; }
+html:not(:lang(zh)) .choices { max-width: calc(100% - 106px); }
+@media (max-width: 500px) {
+  html:not(:lang(zh)) .choices { max-width: 100%; width: 100%; }
+  html:not(:lang(zh)) .option-row > span { flex-basis: auto; }
+  html:not(:lang(zh)) .profile-header .outline-btn { text-align: center; }
+}
+@media (max-width: 360px) {
+  .header-actions { gap: 0; }
+  .account-link { margin-left: 0; }
+  .header-actions .icon-btn { width: 30px; }
+  .brand img { width: 28px; }
+}

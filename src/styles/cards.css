@@ -1,0 +1,12 @@
+.cast-list, .cast-card, .card-editor { display: grid; gap: 12px; min-width: 0; overflow-wrap: anywhere; }
+.cast-card { border: 1px solid var(--line); border-radius: 16px; background: var(--surface); padding: 16px; gap: 9px; font-size: 14px; line-height: 1.7; }
+.cast-card strong { font-weight: 650; }
+.cast-head { display: flex; align-items: center; gap: 8px 14px; flex-wrap: wrap; font-size: 14px; }
+.cast-head strong { font-size: 16px; }
+.cast-role { color: var(--action); background: var(--tint); border-radius: 6px; padding: 2px 7px; font-size: 12px; }
+.cast-card summary { cursor: pointer; color: var(--action); }
+.cast-lines { white-space: pre-wrap; padding: 9px 12px; margin-top: 8px; background: var(--field); border-radius: 10px; }
+.cast-card .danger { color: var(--red); }
+.card-editor label { min-width: 0; display: grid; gap: 5px; }
+.card-editor :is(input, textarea) { width: 100%; padding: 9px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--field); font-size: 15px; color: var(--ink); }
+.card-editor textarea { resize: vertical; }
